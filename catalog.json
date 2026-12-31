@@ -21,6 +21,26 @@
       "preservar": [],
       "visivel": true,
       "conteudo": "DTR.cso"
+    },
+    {
+      "id": "sk1",
+      "nome": "Shank 1 Port Nameless99_Afro",
+      "autor": "",
+      "descricao": "",
+      "versao": "",
+      "tipo": "eboot",
+      "pasta": "SK1",
+      "ficheiro": "SK1.zip",
+      "url": "https://github.com/mozanimes4-arch/pspstore/releases/download/sk1-58db8a8e/SK1.zip",
+      "capa": "capas/sk1-97274c5d.png",
+      "tamanho": 460036740,
+      "tamanho_instalado": 506687609,
+      "sha256": "58db8a8e72c79bf781fadee5dba33bedba0fde3a910bc1f1495341e199828c7c",
+      "requer_dados": false,
+      "instrucoes": "",
+      "preservar": [],
+      "visivel": true,
+      "conteudo": ""
     }
   ]
 }
