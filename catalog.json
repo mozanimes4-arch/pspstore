@@ -121,6 +121,46 @@
       "preservar": [],
       "visivel": true,
       "conteudo": ""
+    },
+    {
+      "id": "7w",
+      "nome": "7 Wonders of the Ancient",
+      "autor": "",
+      "descricao": "",
+      "versao": "",
+      "tipo": "iso",
+      "pasta": "",
+      "ficheiro": "7w.zip",
+      "url": "https://github.com/mozanimes4-arch/pspstore/releases/download/7w-a16e7db1/7w.zip",
+      "capa": "capas/7w-89ba616b.png",
+      "tamanho": 111050265,
+      "tamanho_instalado": 211288064,
+      "sha256": "a16e7db1a934bd4c6ceea63da45eeb61768f5fa7f4dfcbb38e9cb1e8d06ae7eb",
+      "requer_dados": false,
+      "instrucoes": "",
+      "preservar": [],
+      "visivel": true,
+      "conteudo": "7w.iso"
+    },
+    {
+      "id": "bl",
+      "nome": "Burnout Legends",
+      "autor": "",
+      "descricao": "",
+      "versao": "",
+      "tipo": "iso",
+      "pasta": "",
+      "ficheiro": "BL.zip",
+      "url": "https://github.com/mozanimes4-arch/pspstore/releases/download/bl-edc794ef/BL.zip",
+      "capa": "capas/bl-f477ecdb.png",
+      "tamanho": 258653578,
+      "tamanho_instalado": 500301824,
+      "sha256": "edc794ef15ba773fc96375703904c46c69e822ddcd02bfb768404aaf3005515e",
+      "requer_dados": false,
+      "instrucoes": "",
+      "preservar": [],
+      "visivel": true,
+      "conteudo": "BL.iso"
     }
   ]
 }
