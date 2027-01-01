@@ -241,6 +241,26 @@
       "preservar": [],
       "visivel": true,
       "conteudo": "VCS.cso"
+    },
+    {
+      "id": "20q-europe",
+      "nome": "20Q (Europe)",
+      "autor": "",
+      "descricao": "PSP CSO Collection",
+      "versao": "",
+      "tipo": "cso",
+      "pasta": "",
+      "ficheiro": "20Q (Europe).cso",
+      "url": "https://archive.org/download/psp-cso-collection/20Q%20%28Europe%29.cso",
+      "capa": "capas/20q-europe-d9e8553a.png",
+      "tamanho": 10407436,
+      "tamanho_instalado": 10407436,
+      "sha256": "d629f7cfdd0205b20db495dcfb1f4b633e776c818e0216fa808051dc5c2a9d9d",
+      "requer_dados": false,
+      "instrucoes": "",
+      "preservar": [],
+      "visivel": true,
+      "conteudo": "20Q (Europe).cso"
     }
   ]
 }
